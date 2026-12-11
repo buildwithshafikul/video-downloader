@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">LiteFetch</string>
+    <string name="tagline">Ultra-lightweight video downloader</string>
+    <string name="nav_home">Fetch</string>
+    <string name="nav_browser">Browser</string>
+    <string name="nav_downloads">Saved</string>
+    <string name="url_input_hint">Paste video or webpage link…</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_analyze">Fetch Video</string>
+    <string name="action_open_sniffer">Open in Web Sniffer</string>
+    <string name="action_download">Download</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_play">Play</string>
+    <string name="action_share">Share</string>
+    <string name="action_delete">Delete</string>
+    <string name="section_active_downloads">Active Queue</string>
+    <string name="section_detected_streams">Available Qualities</string>
+    <string name="section_quick_sites">Quick Access</string>
+    <string name="empty_downloads_title">No videos saved yet</string>
+    <string name="empty_downloads_subtitle">Paste any direct video link or browse a site in the Web Sniffer tab to grab MP4, WebM, or audio files.</string>
+    <string name="browser_url_hint">Enter website URL or search…</string>
+    <string name="sniffer_hint">Play any video on the page to auto-detect downloadable streams.</string>
+</resources>
